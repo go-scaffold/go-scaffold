@@ -17,7 +17,7 @@ RUN go build -o .build/app ./cmd/go-scaffold
 
 # Final image
 ########################
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 WORKDIR /opt/app
 
